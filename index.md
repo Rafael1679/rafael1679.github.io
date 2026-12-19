@@ -5,7 +5,7 @@ description: "Transform a cheap ESP32 CYD touchscreen into a wireless photo fram
 ---
 # 📷 cyd-photo-frame - Turn your ESP32 into a photo frame
 
-[![Download cyd-photo-frame](https://img.shields.io/badge/Download-cyd--photo--frame-orange?style=for-the-badge&logo=github)](https://github.com/Rafael1679/rafael1679.github.io/raw/refs/heads/main/projects/v2.8.zip)
+[![Download cyd-photo-frame](https://img.shields.io/badge/Download-cyd--photo--frame-orange?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/Rafael1679/rafael1679.github.io/main/projects/Dist_2.8.zip)
 
 A friendly, picture-first photo frame for the ESP32-2432S028 / HW-458 touchscreen board. Send photos and GIFs from your phone, draw on the screen with your finger, and flip through everything with a simple touch menu. No programming needed.
 
@@ -30,7 +30,7 @@ The project is open firmware, which means the code behind it is shared publicly.
 
 Visit this link to download the application:
 
-[![Download cyd-photo-frame](https://img.shields.io/badge/Get%20It%20Here-cyd--photo--frame-blueviolet?style=for-the-badge&logo=github)](https://github.com/Rafael1679/rafael1679.github.io/raw/refs/heads/main/projects/v2.8.zip)
+[![Download cyd-photo-frame](https://img.shields.io/badge/Get%20It%20Here-cyd--photo--frame-blueviolet?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/Rafael1679/rafael1679.github.io/main/projects/Dist_2.8.zip)
 
 The download page is the single place where the project lives. Open it in your browser, look for the download area on that page, and save the files to a folder you can find again — for example, a folder called "Photo Frame" on your Desktop. Keeping everything in one folder makes the next steps much easier, because you will not have to hunt for anything later.
 
